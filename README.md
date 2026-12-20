@@ -136,4 +136,4 @@ git push origin v1.3.1
 
 ## 授權
 
-[MIT](LICENSE)
+[GNU v3](LICENSE)

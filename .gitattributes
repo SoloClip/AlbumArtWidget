@@ -1,0 +1,13 @@
+# Normalize line endings in the repository; Windows checkouts get CRLF where it matters.
+* text=auto
+
+*.cs      text diff=csharp
+*.csproj  text
+*.sln     text eol=crlf
+*.bat     text eol=crlf
+*.cmd     text eol=crlf
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
